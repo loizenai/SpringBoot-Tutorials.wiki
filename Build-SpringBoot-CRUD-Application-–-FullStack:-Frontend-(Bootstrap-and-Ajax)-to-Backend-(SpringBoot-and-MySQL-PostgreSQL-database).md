@@ -10,6 +10,12 @@ In the tutorial, I will introduce how to create a Fullstack SpringBoot RestAPIs 
 ## Project Structure
 ![SpringBoot Project Structure](https://loizenai.com/wp-content/uploads/2020/06/SpringBoot-CRUD-Application-Project-Structure.png)
 
+## Goal
+
+![Add new Customer](https://loizenai.com/wp-content/uploads/2020/06/Add-New-Customer.png)
+
+More at: Tutorial Link: [SpringBoot CRUD Application - Full Stack](https://loizenai.com/build-springboot-crud-application-fullstack-frontend-bootstrap-and-ajax-to-backend-springboot-and-mysql-postgresql-database/)
+
 ***
 
 Related posts:
