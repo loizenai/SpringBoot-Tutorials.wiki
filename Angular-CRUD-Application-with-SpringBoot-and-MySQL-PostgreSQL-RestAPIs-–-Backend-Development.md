@@ -10,7 +10,7 @@ In the tutorial, I introduce how to create an Angular CRUD application to POST/G
 
 ## SpringBoot Backend Architecture
 
-[SpringBoot RestAPIs Backend Architecture Design](https://loizenai.com/wp-content/uploads/2020/06/SpringBoot-RestAPIs-Backend-Architecture-Design.png)
+![SpringBoot RestAPIs Backend Architecture Design](https://loizenai.com/wp-content/uploads/2020/06/SpringBoot-RestAPIs-Backend-Architecture-Design.png)
 
 ## Goal
 
