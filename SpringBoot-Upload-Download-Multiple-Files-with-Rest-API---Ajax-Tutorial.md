@@ -6,7 +6,7 @@ How to build SpringBoot RestAPIs and Ajax client to Upload Download Multiple Fil
 
 ## Overview
 
-[Overview SpringBoot Upload Download Multiple Files with Ajax](https://loizenai.com/wp-content/uploads/2020/05/SpringBoot-Upload-Download-Multiple-Files-RestAPI-and-Ajax-Overview.png)
+![Overview SpringBoot Upload Download Multiple Files with Ajax](https://loizenai.com/wp-content/uploads/2020/05/SpringBoot-Upload-Download-Multiple-Files-RestAPI-and-Ajax-Overview.png)
 
 ## Project Structure
 
