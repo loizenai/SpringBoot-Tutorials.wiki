@@ -9,3 +9,4 @@
 7. [Angular CRUD Application with SpringBoot and MySQL/PostgreSQL RestAPIs – Fullstack Angular 10-9-8 HttpClient Post/Get/Put/Delete ](https://loizenai.com/angular-crud-application-with-springboot-and-mysql-postgresql-restapis-fullstack-angular-httpclient-post-get-put-delete/)
 8. [Spring Boot Security JWT Authentication Example – MySQL/PostgreSQL + Spring JPA + RestAPIs](https://loizenai.com/spring-boot-security-jwt-authentication-example-mysql-postgresql-spring-jpa-restapis/)
 9. [Angular 10 Spring Boot JWT Authentication Example – Angular 6, 8, 9, 10 + Spring Security + MySQL/PostgreSQL ](https://loizenai.com/angular-spring-boot-jwt-authentication-example-angular-6-8-9-spring-security-mysql-postgresql)
+10. [SpringBoot Upload Download Multiple Files Examples with Thymeleaf](https://loizenai.com/springboot-upload-multiple-files-examples-with-thymeleaf/)
